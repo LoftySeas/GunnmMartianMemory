@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
+  <title id="title">Abstract runtime font-page loading</title>
+  <desc id="desc">A scene selects a route, the loader copies one KNJ and TIM pair to runtime memory, and the dialogue renderer resolves codes through that currently loaded page.</desc>
+  <style>text{font-family:system-ui,sans-serif;fill:#172033}.h{font-size:17px;font-weight:700}.s{font-size:13px}.box{stroke:#172033;stroke-width:2;fill:#dcecff}.arrow{stroke:#172033;stroke-width:3;fill:none;marker-end:url(#a)}</style>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#172033"/></marker></defs>
+  <rect class="box" x="40" y="45" width="180" height="80"/><text class="h" x="130" y="78" text-anchor="middle">Scene metadata</text><text class="s" x="130" y="103" text-anchor="middle">page route</text>
+  <rect class="box" x="40" y="200" width="180" height="80"/><text class="h" x="130" y="233" text-anchor="middle">Disc font pages</text><text class="s" x="130" y="258" text-anchor="middle">KNJ + TIM pairs</text>
+  <rect class="box" x="405" y="120" width="200" height="90"/><text class="h" x="505" y="155" text-anchor="middle">Verified loader</text><text class="s" x="505" y="182" text-anchor="middle">select + copy</text>
+  <rect class="box" x="780" y="45" width="180" height="80"/><text class="h" x="870" y="78" text-anchor="middle">Runtime memory</text><text class="s" x="870" y="103" text-anchor="middle">active code + glyph page</text>
+  <rect class="box" x="780" y="200" width="180" height="80"/><text class="h" x="870" y="233" text-anchor="middle">Text renderer</text><text class="s" x="870" y="258" text-anchor="middle">code → glyph</text>
+  <path class="arrow" d="M220 85 H350 V145 H405"/><path class="arrow" d="M220 240 H350 V185 H405"/><path class="arrow" d="M605 165 H700 V85 H780"/><path class="arrow" d="M870 125 V200"/>
+  <text class="s" x="300" y="315">Runtime automation remains experimental until loader state, page hash, and rendered output can be proven without scene recognition.</text>
+</svg>
+

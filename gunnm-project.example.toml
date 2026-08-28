@@ -1,0 +1,19 @@
+# Copy to gunnm-project.toml and replace every local value.
+schema_version = 1
+profile = "profiles/gunnm-martian-memory.json"
+input_image = "input/game.bin"
+expected_input_sha256 = "REPLACE_WITH_SHA256"
+workdir = ".gunnm-work"
+output_image = "dist/game-translated.bin"
+locale = "xx-example"
+
+[files]
+dialogue = "/DIALOG.LDP"
+font_knj = "/FONT.KNJ"
+font_tim = "/FONT.TIM"
+
+[language]
+dialogue = "locales/xx-example/dialogue.jsonl"
+font_updates = "locales/xx-example/font-updates.json"
+character_map = ""
+

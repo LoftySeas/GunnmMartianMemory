@@ -1,0 +1,76 @@
+name: Public core CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  core:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.11", "3.12"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install .
+      - run: python -m compileall -q src tests scripts
+      - run: python -m unittest discover -s tests -v
+      - name: Run both fictional locales
+        run: |
+          python -m gunnm_mm.synthetic .ci-demo
+          gunnm-mm doctor --project .ci-demo/gunnm-project.x-orbit.toml
+          gunnm-mm pipeline run --project .ci-demo/gunnm-project.x-orbit.toml
+          gunnm-mm pipeline run --project .ci-demo/gunnm-project.x-relay.toml
+          gunnm-mm disc verify .ci-demo/dist/synthetic-x-orbit.bin
+          gunnm-mm disc verify .ci-demo/dist/synthetic-x-relay.bin
+
+  boundary:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python scripts/check_public_boundary.py
+
+  docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+      - run: npm run docs:check
+
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install build
+      - run: python -m build
+      - run: python -m venv .wheel-test
+      - run: .wheel-test/bin/python -m pip install dist/*.whl
+      - run: .wheel-test/bin/gunnm-mm --version
+      - uses: actions/upload-artifact@v4
+        with:
+          name: python-distributions
+          path: dist/*

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="260" viewBox="0 0 1100 260" role="img" aria-labelledby="title desc">
+  <title id="title">Mode 2 Form 1 raw sector layout</title>
+  <desc id="desc">A 2352-byte sector divided into sync, address and mode, duplicated subheader, 2048-byte user data, EDC, and ECC.</desc>
+  <style>text{font-family:system-ui,sans-serif;fill:#172033}.label{font-size:17px;font-weight:700}.small{font-size:13px}.box{stroke:#172033;stroke-width:2}.a{fill:#9bd3ff}.b{fill:#ffd38a}.c{fill:#b9e7bd}.d{fill:#d8c2ff}.e{fill:#ffb6b6}</style>
+  <text x="30" y="35" class="label">Raw sector: 2352 bytes</text>
+  <g transform="translate(30 70)">
+    <rect class="box a" x="0" y="0" width="110" height="80"/><text x="55" y="34" text-anchor="middle" class="label">Sync</text><text x="55" y="57" text-anchor="middle" class="small">12 B · 0x000</text>
+    <rect class="box b" x="110" y="0" width="105" height="80"/><text x="162" y="31" text-anchor="middle" class="label">MSF</text><text x="162" y="51" text-anchor="middle" class="small">+ mode</text><text x="162" y="69" text-anchor="middle" class="small">4 B · 0x00C</text>
+    <rect class="box d" x="215" y="0" width="125" height="80"/><text x="277" y="31" text-anchor="middle" class="label">Subheader</text><text x="277" y="51" text-anchor="middle" class="small">duplicated</text><text x="277" y="69" text-anchor="middle" class="small">8 B · 0x010</text>
+    <rect class="box c" x="340" y="0" width="450" height="80"/><text x="565" y="36" text-anchor="middle" class="label">ISO user data</text><text x="565" y="61" text-anchor="middle" class="small">2048 B · 0x018–0x817</text>
+    <rect class="box b" x="790" y="0" width="85" height="80"/><text x="832" y="36" text-anchor="middle" class="label">EDC</text><text x="832" y="61" text-anchor="middle" class="small">4 B</text>
+    <rect class="box e" x="875" y="0" width="165" height="80"/><text x="957" y="36" text-anchor="middle" class="label">ECC P + Q</text><text x="957" y="61" text-anchor="middle" class="small">276 B · through 0x92F</text>
+  </g>
+  <text x="30" y="190" class="small">The patcher edits only the 2048-byte user-data window, then regenerates EDC/ECC before writing the sector.</text>
+  <text x="30" y="215" class="small">Form 2 sectors are rejected because their payload and error-correction layout differ.</text>
+</svg>
+

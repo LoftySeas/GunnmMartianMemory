@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/LoftySeas/GunnmMartianMemory/schemas/language-pack-v1.schema.json",
+  "title": "Gunnm language pack manifest v1",
+  "type": "object",
+  "required": ["schema", "locale", "profile"],
+  "properties": {
+    "schema": {"const": "gunnm-language-pack-v1"},
+    "locale": {"type": "string", "minLength": 1, "pattern": "^[A-Za-z0-9-]+$"},
+    "profile": {"type": "string", "minLength": 1},
+    "fictional": {"type": "boolean"}
+  },
+  "additionalProperties": true
+}
+

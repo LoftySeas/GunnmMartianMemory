@@ -1,0 +1,24 @@
+{
+  "schema": "gunnm-game-profile-v1",
+  "id": "gunnm-martian-memory",
+  "disc": {
+    "sector_format": "MODE2/2352",
+    "user_data_offset": 24,
+    "user_data_size": 2048
+  },
+  "dialogue": {
+    "container": "sector-aligned-ldp",
+    "entry_alignment": 4,
+    "terminator_hex": "0A0A"
+  },
+  "font": {
+    "format": "TIM4+KNJ",
+    "glyph_width": 13,
+    "glyph_height": 13,
+    "planes_per_cell": 4,
+    "cell_columns": 19
+  },
+  "contains_game_text": false,
+  "stability": "verified-static-core"
+}
+

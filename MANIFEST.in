@@ -1,0 +1,10 @@
+include README.md README.zh-CN.md LICENSE LICENSE-DOCS.md CHANGELOG.md
+include gunnm-project.example.toml public-boundary.toml package.json package-lock.json
+recursive-include docs *.md *.csv *.svg
+recursive-include examples *.md
+recursive-include experiments *.md
+recursive-include profiles *.json
+recursive-include schemas *.json
+recursive-include scripts *.py *.mjs *.json
+recursive-include tests *.py
+recursive-include .github *.yml *.md

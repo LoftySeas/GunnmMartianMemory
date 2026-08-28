@@ -1,0 +1,238 @@
+tool,status,io_class,data_exposure,dependencies,tests,evidence,public_replacement,decision
+tools/align_translation_adjustable_tags.py,experimental,translation-review,inspect-before-publishing,__future__;lint_zh_translation_structure,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/allocate_zh_proxy_codes.py,experimental,research-helper,inspect-before-publishing,__future__;analyze_font_code_references;analyze_font_page_mapping;analyze_psx_disc,test_allocate_zh_proxy_codes.py,not-indexed,none,not part of the v0.1 public API
+tools/analyze_charset.py,experimental,font,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/analyze_corpus_binary_alignment.py,experimental,research-helper,inspect-before-publishing,__future__;analyze_psx_disc,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/analyze_font_capacity_expansion.py,experimental,font,inspect-before-publishing,__future__;analyze_psx_disc,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/analyze_font_code_references.py,experimental,font,inspect-before-publishing,__future__;analyze_font_page_mapping;analyze_psx_disc,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/analyze_font_page_context.py,experimental,font,inspect-before-publishing,__future__;capstone,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/analyze_font_page_mapping.py,experimental,font,inspect-before-publishing,__future__;analyze_psx_disc,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/analyze_knj_loader.py,experimental,font,inspect-before-publishing,__future__;capstone,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/analyze_knj_pages.py,experimental,font,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/analyze_ldp_native_page_fields.py,experimental,dialogue,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/analyze_overlay_font_page_writes.py,experimental,font,inspect-before-publishing,__future__;capstone,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/analyze_psx_disc.py,stable,disc-image,local-game-input,__future__,none-detected,not-indexed,gunnm-mm disc inspect,behavior ported and covered by fictional tests
+tools/analyze_table_font_page_budget.py,experimental,font,inspect-before-publishing,__future__;build_page_capacity_hybrid,none-detected,referenced,none,not part of the v0.1 public API
+tools/analyze_text_control_parser.py,experimental,dialogue,inspect-before-publishing,__future__;capstone,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/analyze_text_layout_engine.py,experimental,dialogue,inspect-before-publishing,__future__;capstone,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/apply_reviewed_text_replacements.py,experimental,translation-review,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/apply_reviewed_visible_rewrites.py,experimental,translation-review,inspect-before-publishing,__future__;materialize_language_consistency_findings,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/archive_demo_corpus.py,private-research,research-helper,real-corpus-or-runtime,__future__,none-detected,not-indexed,none,retained only in private research archive
+tools/archive_public_materials.py,private-research,research-helper,real-corpus-or-runtime,__future__,none-detected,not-indexed,none,retained only in private research archive
+tools/audit_machine_translation_draft.py,experimental,translation-review,inspect-before-publishing,__future__,none-detected,referenced,none,not part of the v0.1 public API
+tools/audit_native_text_catalog_font_bitmaps.py,experimental,font,inspect-before-publishing,__future__;audit_native_text_evidence_pack;build_native_text_evidence_catalog;run_native_text_evidence_loop,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/audit_native_text_evidence_pack.py,private-research,dialogue,real-corpus-or-runtime,__future__;build_native_text_evidence_catalog;run_native_text_evidence_loop,test_audit_native_text_evidence_pack.py,not-indexed,none,retained only in private research archive
+tools/audit_selected_baseline_glossary_consistency.py,experimental,translation-review,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/audit_zh_font_capacity.py,experimental,font,inspect-before-publishing,__future__;analyze_font_page_mapping;analyze_psx_disc,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/audit_zh_page_vocabulary.py,experimental,research-helper,inspect-before-publishing,__future__;allocate_zh_proxy_codes,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/batch_translate_nllb.py,private-research,translation-review,real-corpus-or-runtime,__future__;torch;transformers,none-detected,not-indexed,none,retained only in private research archive
+tools/batch_translate_tencent_tmt.py,private-research,translation-review,real-corpus-or-runtime,__future__;batch_translate_nllb;tencentcloud,none-detected,not-indexed,none,retained only in private research archive
+tools/build_auto_proxy_poc.py,experimental,system-ui,inspect-before-publishing,__future__,test_build_auto_proxy_poc.py,referenced,none,not part of the v0.1 public API
+tools/build_consolidated_review_override.py,experimental,translation-review,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/build_executable_ui_translation.py,experimental,translation-review,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/build_extended_knj_fixture.py,experimental,font,inspect-before-publishing,__future__;analyze_psx_disc;build_missing_glyph_poc,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/build_independent_review_recipes.py,experimental,translation-review,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/build_jp_translation.py,experimental,translation-review,inspect-before-publishing,__future__;analyze_psx_disc;build_missing_glyph_poc;patch_psx_disc,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/build_k08_dynamic_selector_core.py,experimental,system-ui,inspect-before-publishing,__future__;analyze_psx_disc,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/build_k08_opening_visual_fixture.py,experimental,system-ui,inspect-before-publishing,__future__;build_k08_dynamic_selector_core,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/build_k08_ui_overlay_manifest.py,experimental,system-ui,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/build_keyed_translation_config_from_visible.py,experimental,translation-review,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/build_missing_glyph_poc.py,experimental,font,inspect-before-publishing,__future__;analyze_psx_disc;patch_psx_disc,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/build_native_text_evidence_catalog.py,private-research,dialogue,real-corpus-or-runtime,__future__,test_native_text_evidence_catalog.py,not-indexed,none,retained only in private research archive
+tools/build_page_capacity_hybrid.py,experimental,system-ui,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/build_poc_fonts.py,experimental,font,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/build_runtime_evidence_queue.py,private-research,runtime,real-corpus-or-runtime,__future__;review_console,none-detected,not-indexed,none,retained only in private research archive
+tools/build_spare_font_page_loader_fixture.py,experimental,font,inspect-before-publishing,__future__;analyze_psx_disc,none-detected,referenced,none,not part of the v0.1 public API
+tools/build_system_ui_render_evidence.py,private-research,system-ui,real-corpus-or-runtime,__future__;zlib,none-detected,not-indexed,none,retained only in private research archive
+tools/build_v37_k08_paged_candidate.py,experimental,system-ui,inspect-before-publishing,__future__;build_k08_dynamic_selector_core,none-detected,referenced,none,not part of the v0.1 public API
+tools/build_vnext_merge_manifest.py,experimental,system-ui,inspect-before-publishing,__future__,none-detected,referenced,none,not part of the v0.1 public API
+tools/build_world_map_jump_fixture.py,private-research,runtime,real-corpus-or-runtime,__future__,none-detected,referenced,none,retained only in private research archive
+tools/check_repository_boundary.py,experimental,research-helper,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/classify_fullwidth_latin_residue.py,experimental,research-helper,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/combine_disjoint_translation_overlays.py,experimental,translation-review,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/compare_native_text_evidence_images.py,private-research,dialogue,real-corpus-or-runtime,PIL;__future__;audit_native_text_evidence_pack;build_native_text_evidence_catalog;render_native_glyph_records;run_native_text_evidence_loop,test_compare_native_text_evidence_images.py,not-indexed,none,retained only in private research archive
+tools/compile_executable_ui_files.py,experimental,system-ui,inspect-before-publishing,__future__;analyze_psx_disc,test_compile_executable_ui_scope.py,referenced,none,not part of the v0.1 public API
+tools/compile_zh_ldp_files.py,experimental,dialogue,inspect-before-publishing,__future__;analyze_psx_disc,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/consolidate_translation_overrides.py,experimental,translation-review,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/disassemble_psx_exe.py,experimental,disc-image,inspect-before-publishing,__future__;capstone,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/disassemble_psx_range.py,experimental,disc-image,inspect-before-publishing,__future__;capstone,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/disassemble_raw_mips.py,experimental,research-helper,inspect-before-publishing,__future__;capstone,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/dump_duckstation_state_ram.py,private-research,runtime,real-corpus-or-runtime,__future__;probe_duckstation_scene_gdb,none-detected,referenced,none,retained only in private research archive
+tools/export_zh_translation_template.py,experimental,translation-review,inspect-before-publishing,__future__;analyze_psx_disc,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/extend_executable_ui_fonts.py,experimental,font,inspect-before-publishing,__future__;build_executable_ui_translation,none-detected,referenced,none,not part of the v0.1 public API
+tools/extract_executable_ui_template.py,experimental,system-ui,inspect-before-publishing,__future__;analyze_psx_disc,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/extract_glyph_bitmap.py,experimental,font,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/extract_japanese_speakers.py,experimental,research-helper,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/extract_kbitx_glyphs.py,experimental,font,inspect-before-publishing,__future__;kbitfont;lxml,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/extract_psx_files.py,stable,disc-image,local-game-input,__future__;analyze_psx_disc,none-detected,referenced,gunnm-mm disc extract,behavior ported and covered by fictional tests
+tools/extract_reviewed_glossary_overrides.py,experimental,translation-review,inspect-before-publishing,__future__;lint_translation_glossary;materialize_language_consistency_findings,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/extract_translation_corpus.py,experimental,translation-review,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/filter_untranslated_source_packet.py,experimental,translation-review,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/finalize_runtime_evidence.py,private-research,runtime,real-corpus-or-runtime,__future__,none-detected,not-indexed,none,retained only in private research archive
+tools/find_iso_ascii_occurrences.py,experimental,disc-image,inspect-before-publishing,__future__;analyze_psx_disc,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/generate_japanese_source_overrides.py,experimental,research-helper,inspect-before-publishing,__future__;analyze_psx_disc,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/generate_runtime_dialogue_fixture.py,private-research,runtime,real-corpus-or-runtime,__future__,none-detected,not-indexed,none,retained only in private research archive
+tools/generate_translation_master.py,experimental,translation-review,inspect-before-publishing,__future__,none-detected,referenced,none,not part of the v0.1 public API
+tools/gunnm_font.py,stable,font,local-game-input,__future__,none-detected,not-indexed,gunnm-mm font,behavior ported and covered by fictional tests
+tools/gunnm_ldp.py,stable,dialogue,local-game-input,__future__,none-detected,not-indexed,gunnm-mm text,behavior ported and covered by fictional tests
+tools/gunnm_tags.py,stable,dialogue,local-game-input,__future__,none-detected,not-indexed,gunnm-mm text import,behavior ported and covered by fictional tests
+tools/import_system_ui_runtime_screenshot.py,private-research,runtime,real-corpus-or-runtime,__future__,none-detected,not-indexed,none,retained only in private research archive
+tools/infer_executable_font_pages.py,experimental,font,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/inspect_duckstation_loaded_font.py,private-research,font,real-corpus-or-runtime,__future__;ctypes;snapshot_duckstation_guest_context,none-detected,not-indexed,none,retained only in private research archive
+tools/inspect_duckstation_savestate.py,private-research,runtime,real-corpus-or-runtime,PIL;__future__;ctypes;lzma;zlib,none-detected,not-indexed,none,retained only in private research archive
+tools/inventory_downloads.py,experimental,research-helper,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/jump_duckstation_scene_live.py,private-research,runtime,real-corpus-or-runtime,__future__;build_world_map_jump_fixture;probe_duckstation_scene_gdb;run_duckstation_coldboot_checkpoint,none-detected,not-indexed,none,retained only in private research archive
+tools/layer_translation_overlays.py,experimental,translation-review,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/lint_translation_glossary.py,experimental,translation-review,inspect-before-publishing,__future__;allocate_zh_proxy_codes,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/lint_translation_provenance.py,experimental,translation-review,inspect-before-publishing,__future__,none-detected,referenced,none,not part of the v0.1 public API
+tools/lint_translation_region_policy.py,experimental,translation-review,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/lint_zh_translation_layout.py,experimental,translation-review,inspect-before-publishing,__future__,none-detected,referenced,none,not part of the v0.1 public API
+tools/lint_zh_translation_structure.py,experimental,translation-review,inspect-before-publishing,__future__,none-detected,referenced,none,not part of the v0.1 public API
+tools/locate_runtime_font.py,private-research,font,real-corpus-or-runtime,__future__;ctypes;locate_runtime_ldp,none-detected,not-indexed,none,retained only in private research archive
+tools/locate_runtime_ldp.py,private-research,runtime,real-corpus-or-runtime,__future__;analyze_psx_disc;ctypes,none-detected,not-indexed,none,retained only in private research archive
+tools/map_duckstation_lba_log.py,private-research,runtime,real-corpus-or-runtime,__future__,none-detected,not-indexed,none,retained only in private research archive
+tools/mark_duckstation_restore_probe.py,private-research,runtime,real-corpus-or-runtime,__future__;dump_duckstation_state_ram;probe_duckstation_scene_gdb;run_duckstation_coldboot_checkpoint,none-detected,not-indexed,none,retained only in private research archive
+tools/materialize_choice_anchor_repairs.py,experimental,research-helper,inspect-before-publishing,__future__;build_independent_review_recipes,none-detected,referenced,none,not part of the v0.1 public API
+tools/materialize_dialogue_quality_overrides.py,experimental,dialogue,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/materialize_game_safe_translation.py,experimental,translation-review,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/materialize_keyed_translation_overrides.py,experimental,translation-review,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/materialize_language_consistency_findings.py,experimental,research-helper,inspect-before-publishing,__future__;difflib,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/materialize_page_visible_replacements.py,experimental,research-helper,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/materialize_source_guarded_replacements.py,experimental,research-helper,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/materialize_translation_draft.py,experimental,translation-review,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/materialize_translation_overrides.py,experimental,translation-review,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/materialize_visible_ascii_fullwidth.py,experimental,research-helper,inspect-before-publishing,__future__;batch_translate_nllb,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/merge_translation_overlays.py,experimental,translation-review,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/normalize_shift_jis_compatibility.py,experimental,research-helper,inspect-before-publishing,__future__;allocate_zh_proxy_codes,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/normalize_translation_ellipsis.py,experimental,translation-review,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/normalize_translation_speakers.py,experimental,translation-review,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/normalize_translation_unicode.py,experimental,translation-review,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/normalize_zh_linebreak_tags.py,experimental,dialogue,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/offline_review/__init__.py,experimental,research-helper,inspect-before-publishing,stdlib-or-local,test_review_console_server.py,not-indexed,none,not part of the v0.1 public API
+tools/offline_review/build_package.py,experimental,system-ui,inspect-before-publishing,__future__,test_offline_review.py,not-indexed,none,not part of the v0.1 public API
+tools/offline_review/import_submission.py,experimental,research-helper,inspect-before-publishing,__future__;tools,test_offline_review.py,not-indexed,none,not part of the v0.1 public API
+tools/override_runtime_font_pages.py,private-research,font,real-corpus-or-runtime,__future__,none-detected,not-indexed,none,retained only in private research archive
+tools/paratranz_sync.py,private-research,translation-review,real-corpus-or-runtime,__future__;mimetypes,test_paratranz_sync.py,referenced,none,retained only in private research archive
+tools/patch_full_font_page_selector.py,experimental,font,inspect-before-publishing,__future__;build_k08_dynamic_selector_core,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/patch_player_name_tim.py,experimental,system-ui,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/patch_psx_disc.py,stable,disc-image,local-game-input,__future__,none-detected,referenced,gunnm-mm disc patch,behavior ported and covered by fictional tests
+tools/patch_system_texture_player_name.py,experimental,dialogue,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/patch_system_ui_aliases_into_paged_fonts.py,experimental,font,inspect-before-publishing,__future__;analyze_psx_disc,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/plan_build_image_cleanup.py,experimental,system-ui,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/plan_full_font_page_routes.py,experimental,font,inspect-before-publishing,__future__;allocate_zh_proxy_codes,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/plan_translation_batch.py,experimental,translation-review,inspect-before-publishing,__future__;analyze_font_page_mapping;analyze_psx_disc,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/plan_translation_queue.py,experimental,translation-review,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/postedit_tmt_draft.py,experimental,research-helper,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/preflight_duckstation_runtime.py,private-research,runtime,real-corpus-or-runtime,__future__;configparser,none-detected,referenced,none,retained only in private research archive
+tools/prepare_duckstation_scene_template_live.py,private-research,runtime,real-corpus-or-runtime,__future__;dump_duckstation_state_ram;probe_duckstation_scene_gdb;run_duckstation_coldboot_checkpoint,none-detected,not-indexed,none,retained only in private research archive
+tools/prepare_endgame_review_integration.py,experimental,translation-review,inspect-before-publishing,__future__;materialize_choice_anchor_repairs,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/prepare_executable_ui_translation_packet.py,experimental,translation-review,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/prepare_full_paged_translation_variant.py,experimental,translation-review,inspect-before-publishing,__future__;build_k08_dynamic_selector_core,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/prepare_k08_split_validation_translations.py,experimental,translation-review,inspect-before-publishing,__future__;build_k08_dynamic_selector_core;build_page_capacity_hybrid,none-detected,referenced,none,not part of the v0.1 public API
+tools/prepare_zh_glyph_sources.py,experimental,font,inspect-before-publishing,__future__;allocate_zh_proxy_codes;extract_kbitx_glyphs,none-detected,referenced,none,not part of the v0.1 public API
+tools/probe_duckstation_scene_gdb.py,private-research,runtime,real-corpus-or-runtime,__future__,none-detected,not-indexed,none,retained only in private research archive
+tools/probe_duckstation_textbox_renderer.py,private-research,runtime,real-corpus-or-runtime,__future__;dump_duckstation_state_ram;probe_duckstation_scene_gdb;run_duckstation_coldboot_checkpoint,none-detected,not-indexed,none,retained only in private research archive
+tools/propagate_exact_japanese_translation.py,experimental,translation-review,inspect-before-publishing,__future__;lint_zh_translation_structure,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/rasterize_glyph.py,experimental,font,inspect-before-publishing,PIL;__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/refine_full_language_consistency_audit.py,experimental,research-helper,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/render_native_glyph_records.py,experimental,font,inspect-before-publishing,PIL;__future__;inspect_duckstation_savestate,test_render_native_glyph_records.py,not-indexed,none,not part of the v0.1 public API
+tools/render_systex_texture.py,experimental,dialogue,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/render_tim4_texture.py,experimental,dialogue,inspect-before-publishing,__future__;render_systex_texture,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/report_capacity_deferred_revisions.py,experimental,research-helper,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/resolve_font_page_sequences.py,experimental,font,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/review_console/__init__.py,private-research,research-helper,real-corpus-or-runtime,stdlib-or-local,test_review_console_server.py,not-indexed,none,retained only in private research archive
+tools/review_console/build_index.py,private-research,system-ui,real-corpus-or-runtime,__future__;repository,test_review_console_executable_ui_writeback.py;test_review_console_finalize.py;test_review_console_repository.py;test_review_console_server.py;test_review_console_writeback.py,not-indexed,none,retained only in private research archive
+tools/review_console/executable_ui_writeback.py,private-research,system-ui,real-corpus-or-runtime,__future__;repository,test_review_console_executable_ui_writeback.py,not-indexed,none,retained only in private research archive
+tools/review_console/finalize_pilot.py,private-research,research-helper,real-corpus-or-runtime,__future__;repository;server;writeback,test_review_console_finalize.py,not-indexed,none,retained only in private research archive
+tools/review_console/full_review.py,private-research,translation-review,real-corpus-or-runtime,__future__;repository,test_review_console_finalize.py;test_review_console_full_review.py;test_review_console_server.py,not-indexed,none,retained only in private research archive
+tools/review_console/import_candidates.py,private-research,research-helper,real-corpus-or-runtime,__future__;repository,test_review_console_full_review.py;test_review_console_repository.py,not-indexed,none,retained only in private research archive
+tools/review_console/merge_review_term_proposals.py,private-research,translation-review,real-corpus-or-runtime,__future__;repository,test_review_console_full_review.py,not-indexed,none,retained only in private research archive
+tools/review_console/preflight.py,private-research,research-helper,real-corpus-or-runtime,__future__;repository,test_review_console_finalize.py;test_review_console_repository.py;test_review_console_server.py;test_review_console_writeback.py,not-indexed,none,retained only in private research archive
+tools/review_console/prepare_pilot.py,private-research,research-helper,real-corpus-or-runtime,__future__;repository,none-detected,not-indexed,none,retained only in private research archive
+tools/review_console/repository.py,private-research,research-helper,real-corpus-or-runtime,__future__;preflight,test_review_console_executable_ui_writeback.py;test_review_console_finalize.py;test_review_console_full_review.py;test_review_console_repository.py;test_review_console_server.py;test_review_console_writeback.py,not-indexed,none,retained only in private research archive
+tools/review_console/revalidate_executable_ui_staged.py,private-research,dialogue,real-corpus-or-runtime,__future__;repository,none-detected,not-indexed,none,retained only in private research archive
+tools/review_console/revalidate_staged.py,private-research,dialogue,real-corpus-or-runtime,__future__;preflight;repository,none-detected,not-indexed,none,retained only in private research archive
+tools/review_console/run_pilot_validation.py,private-research,research-helper,real-corpus-or-runtime,__future__;repository;writeback,none-detected,not-indexed,none,retained only in private research archive
+tools/review_console/server.py,private-research,research-helper,real-corpus-or-runtime,__future__;repository;secrets,test_offline_review.py;test_review_console_finalize.py;test_review_console_repository.py;test_review_console_server.py,not-indexed,none,retained only in private research archive
+tools/review_console/writeback.py,private-research,research-helper,real-corpus-or-runtime,__future__;preflight;repository,test_review_console_executable_ui_writeback.py;test_review_console_full_review.py;test_review_console_repository.py;test_review_console_server.py;test_review_console_writeback.py,not-indexed,none,retained only in private research archive
+tools/run_duckstation_coldboot_checkpoint.py,private-research,runtime,real-corpus-or-runtime,__future__;build_world_map_jump_fixture;probe_duckstation_scene_gdb,none-detected,referenced,none,retained only in private research archive
+tools/run_duckstation_textbox_fixture_batch.py,private-research,runtime,real-corpus-or-runtime,PIL;__future__;ctypes;dump_duckstation_state_ram;probe_duckstation_scene_gdb;probe_duckstation_textbox_renderer;run_duckstation_coldboot_checkpoint;types,test_duckstation_textbox_fixture_batch.py,not-indexed,none,retained only in private research archive
+tools/run_native_text_evidence_loop.py,private-research,dialogue,real-corpus-or-runtime,PIL;__future__;build_native_text_evidence_catalog;dump_duckstation_state_ram;probe_duckstation_scene_gdb;probe_duckstation_textbox_renderer;render_native_glyph_records;run_duckstation_coldboot_checkpoint;run_duckstation_textbox_fixture_batch,test_native_text_evidence_loop.py,not-indexed,none,retained only in private research archive
+tools/run_runtime_evidence_loop.py,private-research,runtime,real-corpus-or-runtime,__future__;ctypes;dump_duckstation_state_ram;probe_duckstation_scene_gdb;repository;run_duckstation_coldboot_checkpoint,test_runtime_evidence_loop.py,referenced,none,retained only in private research archive
+tools/snapshot_duckstation_guest_context.py,private-research,runtime,real-corpus-or-runtime,__future__;ctypes;locate_runtime_ldp,none-detected,referenced,none,retained only in private research archive
+tools/synchronize_translation_glossary.py,experimental,translation-review,inspect-before-publishing,__future__;allocate_zh_proxy_codes;lint_translation_glossary,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_align_translation_adjustable_tags.py,experimental,translation-review,inspect-before-publishing,align_translation_adjustable_tags;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_apply_reviewed_text_replacements.py,experimental,translation-review,inspect-before-publishing,apply_reviewed_text_replacements;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_apply_reviewed_visible_rewrites.py,experimental,translation-review,inspect-before-publishing,apply_reviewed_visible_rewrites;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_audit_machine_translation_draft.py,experimental,translation-review,inspect-before-publishing,audit_machine_translation_draft;unittest,none-detected,referenced,none,not part of the v0.1 public API
+tools/test_audit_selected_baseline_glossary_consistency.py,experimental,translation-review,inspect-before-publishing,__future__;audit_selected_baseline_glossary_consistency;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_build_consolidated_review_override.py,experimental,translation-review,inspect-before-publishing,__future__;build_consolidated_review_override;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_build_executable_ui_translation.py,experimental,translation-review,inspect-before-publishing,build_executable_ui_translation;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_build_independent_review_recipes.py,experimental,translation-review,inspect-before-publishing,build_independent_review_recipes;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_build_k08_dynamic_selector_core.py,experimental,system-ui,inspect-before-publishing,build_k08_dynamic_selector_core;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_build_keyed_translation_config_from_visible.py,experimental,translation-review,inspect-before-publishing,build_keyed_translation_config_from_visible;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_build_page_capacity_hybrid.py,experimental,system-ui,inspect-before-publishing,build_page_capacity_hybrid;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_build_poc_fonts_preserves_glyphs.py,experimental,font,inspect-before-publishing,unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_build_spare_font_page_loader_fixture.py,experimental,font,inspect-before-publishing,build_spare_font_page_loader_fixture;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_build_vnext_merge_manifest.py,experimental,system-ui,inspect-before-publishing,__future__;build_vnext_merge_manifest;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_build_world_map_jump_fixture.py,private-research,runtime,real-corpus-or-runtime,build_world_map_jump_fixture;unittest,none-detected,not-indexed,none,retained only in private research archive
+tools/test_classify_fullwidth_latin_residue.py,experimental,research-helper,inspect-before-publishing,classify_fullwidth_latin_residue;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_combine_disjoint_translation_overlays.py,experimental,translation-review,inspect-before-publishing,__future__;combine_disjoint_translation_overlays;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_extend_executable_ui_fonts.py,experimental,font,inspect-before-publishing,extend_executable_ui_fonts;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_extract_executable_ui_template.py,experimental,system-ui,inspect-before-publishing,extract_executable_ui_template;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_extract_reviewed_glossary_overrides.py,experimental,translation-review,inspect-before-publishing,extract_reviewed_glossary_overrides;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_filter_untranslated_source_packet.py,experimental,translation-review,inspect-before-publishing,__future__;filter_untranslated_source_packet;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_font_roundtrip_manifest.py,experimental,font,inspect-before-publishing,__future__;unittest;validate_font_roundtrip,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_gunnm_tags.py,experimental,dialogue,inspect-before-publishing,unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_japanese_source_overrides.py,experimental,research-helper,inspect-before-publishing,generate_japanese_source_overrides;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_knj_sector_expansion.py,experimental,font,inspect-before-publishing,__future__;allocate_zh_proxy_codes;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_layer_translation_overlays.py,experimental,translation-review,inspect-before-publishing,__future__;layer_translation_overlays;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_lint_translation_glossary.py,experimental,translation-review,inspect-before-publishing,lint_translation_glossary;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_materialize_choice_anchor_repairs.py,experimental,research-helper,inspect-before-publishing,__future__;materialize_choice_anchor_repairs;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_materialize_keyed_translation_overrides.py,experimental,translation-review,inspect-before-publishing,__future__;materialize_keyed_translation_overrides;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_materialize_language_consistency_findings.py,experimental,research-helper,inspect-before-publishing,__future__;materialize_language_consistency_findings;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_materialize_source_guarded_replacements.py,experimental,research-helper,inspect-before-publishing,__future__;materialize_source_guarded_replacements;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_materialize_translation_draft.py,experimental,translation-review,inspect-before-publishing,__future__;materialize_translation_draft;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_merge_translation_overlays.py,experimental,translation-review,inspect-before-publishing,__future__;merge_translation_overlays;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_normalize_shift_jis_compatibility.py,experimental,research-helper,inspect-before-publishing,normalize_shift_jis_compatibility;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_normalize_translation_ellipsis.py,experimental,translation-review,inspect-before-publishing,__future__;normalize_translation_ellipsis;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_normalize_translation_speakers.py,experimental,translation-review,inspect-before-publishing,normalize_translation_speakers;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_patch_replacement_manifest.py,experimental,research-helper,inspect-before-publishing,unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_patch_system_ui_aliases_into_paged_fonts.py,experimental,font,inspect-before-publishing,patch_system_ui_aliases_into_paged_fonts;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_prepare_endgame_review_integration.py,experimental,translation-review,inspect-before-publishing,__future__;prepare_endgame_review_integration;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_prepare_executable_ui_translation_packet.py,experimental,translation-review,inspect-before-publishing,prepare_executable_ui_translation_packet;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_propagate_exact_japanese_translation.py,experimental,translation-review,inspect-before-publishing,__future__;propagate_exact_japanese_translation;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_resolve_font_page_sequences.py,experimental,font,inspect-before-publishing,resolve_font_page_sequences;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_tim_font_expansion.py,experimental,font,inspect-before-publishing,unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_translation_master.py,experimental,translation-review,inspect-before-publishing,extract_japanese_speakers;generate_translation_master;plan_translation_queue;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_validate_choice_semantic_anchors.py,experimental,research-helper,inspect-before-publishing,__future__;unittest;validate_choice_semantic_anchors,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_validate_dialogue_page_glyphs.py,experimental,font,inspect-before-publishing,unittest,none-detected,referenced,none,not part of the v0.1 public API
+tools/test_validate_duplicate_speaker_prefixes.py,experimental,research-helper,inspect-before-publishing,unittest;validate_duplicate_speaker_prefixes,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_validate_reserved_font_codes.py,experimental,font,inspect-before-publishing,unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_zh_translation_layout.py,experimental,translation-review,inspect-before-publishing,__future__;tools;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/test_zh_translation_structure.py,experimental,translation-review,inspect-before-publishing,lint_zh_translation_structure;unittest,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/third_party/fonts/ZLabs-Pixel-12px/tools/build.py,third-party,system-ui,licensed-upstream,fontTools;kbitfont;kbitx_marge_fallback;kbitx_marge_selected;options;path_define;pixel_font_builder,test_build_auto_proxy_poc.py;test_native_text_evidence_catalog.py;test_offline_review.py;test_render_native_glyph_records.py;test_review_console_executable_ui_writeback.py;test_review_console_finalize.py;test_review_console_full_review.py;test_review_console_repository.py;test_review_console_server.py;test_review_console_writeback.py,not-indexed,none,not project-authored; use upstream version and license
+tools/third_party/fonts/ZLabs-Pixel-12px/tools/kbitx_compare_old.py,third-party,research-helper,licensed-upstream,stdlib-or-local,none-detected,not-indexed,none,not project-authored; use upstream version and license
+tools/third_party/fonts/ZLabs-Pixel-12px/tools/kbitx_marge_fallback.py,third-party,research-helper,licensed-upstream,stdlib-or-local,none-detected,not-indexed,none,not project-authored; use upstream version and license
+tools/third_party/fonts/ZLabs-Pixel-12px/tools/kbitx_marge_selected.py,third-party,research-helper,licensed-upstream,stdlib-or-local,none-detected,not-indexed,none,not project-authored; use upstream version and license
+tools/third_party/fonts/ZLabs-Pixel-12px/tools/kbitx_parser.py,third-party,research-helper,licensed-upstream,stdlib-or-local,none-detected,not-indexed,none,not project-authored; use upstream version and license
+tools/third_party/fonts/ZLabs-Pixel-12px/tools/options.py,third-party,research-helper,licensed-upstream,stdlib-or-local,none-detected,not-indexed,none,not project-authored; use upstream version and license
+tools/third_party/fonts/ZLabs-Pixel-12px/tools/path_define.py,third-party,research-helper,licensed-upstream,stdlib-or-local,none-detected,not-indexed,none,not project-authored; use upstream version and license
+tools/trace_duckstation_font_load_timing.py,private-research,font,real-corpus-or-runtime,__future__;ctypes;snapshot_duckstation_guest_context,none-detected,not-indexed,none,retained only in private research archive
+tools/validate_choice_semantic_anchors.py,experimental,research-helper,inspect-before-publishing,__future__;build_independent_review_recipes;materialize_choice_anchor_repairs,none-detected,referenced,none,not part of the v0.1 public API
+tools/validate_dialogue_page_glyphs.py,experimental,font,inspect-before-publishing,__future__,none-detected,referenced,none,not part of the v0.1 public API
+tools/validate_dialogue_roundtrip.py,stable,dialogue,local-game-input,__future__;analyze_psx_disc,none-detected,not-indexed,gunnm-mm text validate,behavior ported and covered by fictional tests
+tools/validate_duplicate_speaker_prefixes.py,experimental,research-helper,inspect-before-publishing,__future__,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/validate_font_roundtrip.py,stable,font,local-game-input,__future__,none-detected,referenced,gunnm-mm font validate,behavior ported and covered by fictional tests
+tools/validate_k08_jump_fixture.py,private-research,runtime,real-corpus-or-runtime,__future__;build_spare_font_page_loader_fixture;build_world_map_jump_fixture,none-detected,not-indexed,none,retained only in private research archive
+tools/validate_ldp_roundtrip.py,experimental,dialogue,inspect-before-publishing,__future__;analyze_psx_disc,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/validate_reserved_font_codes.py,experimental,font,inspect-before-publishing,__future__,none-detected,referenced,none,not part of the v0.1 public API
+tools/validate_tagged_corpus_compilation.py,experimental,dialogue,inspect-before-publishing,__future__;analyze_psx_disc,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/verify_crossrange_fix_coverage.py,experimental,research-helper,inspect-before-publishing,__future__;materialize_choice_anchor_repairs,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/verify_duckstation_live_scene.py,private-research,runtime,real-corpus-or-runtime,__future__;build_extended_knj_fixture;dump_duckstation_state_ram;probe_duckstation_scene_gdb;run_duckstation_coldboot_checkpoint,test_runtime_evidence_loop.py,not-indexed,none,retained only in private research archive
+tools/verify_duckstation_state_restore.py,private-research,runtime,real-corpus-or-runtime,__future__;dump_duckstation_state_ram;probe_duckstation_scene_gdb,none-detected,not-indexed,none,retained only in private research archive
+tools/verify_enbase_dialogue_candidate.py,experimental,dialogue,inspect-before-publishing,__future__;analyze_psx_disc;build_jp_translation;build_missing_glyph_poc,none-detected,referenced,none,not part of the v0.1 public API
+tools/verify_full_font_page_selector.py,experimental,font,inspect-before-publishing,__future__;build_k08_dynamic_selector_core;patch_full_font_page_selector,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/verify_k08_dynamic_selector_core.py,experimental,research-helper,inspect-before-publishing,__future__;build_k08_dynamic_selector_core,none-detected,not-indexed,none,not part of the v0.1 public API
+tools/verify_k08_paged_candidate.py,experimental,research-helper,inspect-before-publishing,__future__;analyze_psx_disc;build_k08_dynamic_selector_core;build_missing_glyph_poc;verify_enbase_dialogue_candidate,test_verify_k08_paged_candidate.py,not-indexed,none,not part of the v0.1 public API
+tools/verify_runtime_fixture_memory.py,private-research,runtime,real-corpus-or-runtime,__future__;ctypes;locate_runtime_ldp,none-detected,referenced,none,retained only in private research archive

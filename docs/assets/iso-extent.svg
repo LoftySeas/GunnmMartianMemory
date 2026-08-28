@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+  <title id="title">ISO9660 extents inside raw Mode2 sectors</title>
+  <desc id="desc">The primary volume descriptor points to a root directory whose record points to one or more contiguous 2048-byte file extents.</desc>
+  <style>text{font-family:system-ui,sans-serif;fill:#172033}.h{font-size:17px;font-weight:700}.s{font-size:13px}.box{stroke:#172033;stroke-width:2;fill:#dcecff}.arrow{stroke:#172033;stroke-width:3;fill:none;marker-end:url(#a)}</style>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#172033"/></marker></defs>
+  <rect class="box" x="40" y="80" width="180" height="90"/><text class="h" x="130" y="115" text-anchor="middle">PVD · LBA 16</text><text class="s" x="130" y="142" text-anchor="middle">root record + volume size</text>
+  <rect class="box" x="400" y="80" width="200" height="90"/><text class="h" x="500" y="115" text-anchor="middle">Root directory</text><text class="s" x="500" y="142" text-anchor="middle">both-endian LBA + size</text>
+  <rect class="box" x="780" y="45" width="170" height="55"/><rect class="box" x="780" y="115" width="170" height="55"/><rect class="box" x="780" y="185" width="170" height="55"/>
+  <text class="h" x="865" y="78" text-anchor="middle">File sector 0</text><text class="h" x="865" y="148" text-anchor="middle">File sector 1</text><text class="h" x="865" y="218" text-anchor="middle">File sector n</text>
+  <path class="arrow" d="M220 125 H400"/><path class="arrow" d="M600 125 H745 V73 H780"/><path class="arrow" d="M745 125 H780"/><path class="arrow" d="M745 125 V213 H780"/>
+  <text class="s" x="40" y="270">Relocation appends new raw sectors, patches both endian copies in the directory record, and updates the PVD volume-space count.</text>
+</svg>
+

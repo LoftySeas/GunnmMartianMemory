@@ -1,0 +1,73 @@
+schema_version = 1
+max_file_bytes = 5242880
+
+root_files = [
+  ".gitattributes",
+  ".gitignore",
+  "CHANGELOG.md",
+  "CODE_OF_CONDUCT.md",
+  "CONTRIBUTING.md",
+  "LICENSE",
+  "LICENSE-DOCS.md",
+  "MANIFEST.in",
+  "package-lock.json",
+  "package.json",
+  "README.md",
+  "README.zh-CN.md",
+  "RELEASE_CHECKLIST.md",
+  "SECURITY.md",
+  "gunnm-project.example.toml",
+  "public-boundary.toml",
+  "pyproject.toml",
+]
+
+allowed_prefixes = [
+  ".github/",
+  "docs/",
+  "examples/",
+  "experiments/",
+  "profiles/",
+  "schemas/",
+  "scripts/",
+  "src/",
+  "tests/",
+]
+
+denied_suffixes = [
+  ".7z", ".bin", ".ccd", ".chd", ".cue", ".db", ".dll", ".ecm",
+  ".edp", ".exe", ".img", ".iso", ".knj", ".ldp", ".mdf", ".mds",
+  ".p12", ".pbp", ".pem", ".pfx", ".rar", ".sav", ".spb", ".sqlite",
+  ".sqlite3", ".state", ".sub", ".tim", ".xa", ".xxa", ".zip",
+]
+
+# Every PNG or SVG in the public tree must have an exact entry here.
+
+[[media]]
+path = "docs/assets/font-layout.svg"
+sha256 = "b2bb7afd680521e414c50e854c83d7173f2f4c6ff5a4c5c315fadcd59d9f48f5"
+license = "CC-BY-4.0"
+source = "authored SVG"
+
+[[media]]
+path = "docs/assets/iso-extent.svg"
+sha256 = "09156bc2c6dc2d4f59866885aa7f9f7f051b74e62982a01b0625c1f38637e113"
+license = "CC-BY-4.0"
+source = "authored SVG"
+
+[[media]]
+path = "docs/assets/ldp-layout.svg"
+sha256 = "6471fb97288e8b3348f0650f7f177b516a419c7cf5e3e2201b7535b287f07ee7"
+license = "CC-BY-4.0"
+source = "authored SVG"
+
+[[media]]
+path = "docs/assets/mode2-sector.svg"
+sha256 = "8e864fbaad175e3f39f3f9051ea0bb4d4cc268914fbbbd9188c55a0de5cd7c72"
+license = "CC-BY-4.0"
+source = "authored SVG"
+
+[[media]]
+path = "docs/assets/runtime-pages.svg"
+sha256 = "842bb5f2a7c5b805dfb297f4f1187708a8bcc7dc41d5336aa4ef55faa765e2ae"
+license = "CC-BY-4.0"
+source = "authored SVG"

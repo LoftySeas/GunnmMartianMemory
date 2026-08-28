@@ -1,0 +1,28 @@
+name: Tool bug
+description: Report a reproducible failure without attaching game data
+title: "[bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Do not upload a disc image, extracted file, save state, screenshot, BIOS, complete text, or credential.
+  - type: textarea
+    id: command
+    attributes:
+      label: Command and redacted output
+      description: Prefer the fictional fixture or hashes and structural metadata.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: gunnm-mm version
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction with the synthetic fixture
+    validations:
+      required: true
+

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/LoftySeas/GunnmMartianMemory/schemas/game-profile-v1.schema.json",
+  "title": "Gunnm technical game profile v1",
+  "type": "object",
+  "required": ["schema", "id", "disc", "dialogue", "font", "contains_game_text"],
+  "properties": {
+    "schema": {"const": "gunnm-game-profile-v1"},
+    "id": {"type": "string", "minLength": 1},
+    "disc": {"type": "object"},
+    "dialogue": {"type": "object"},
+    "font": {"type": "object"},
+    "contains_game_text": {"const": false},
+    "stability": {"type": "string"}
+  },
+  "additionalProperties": true
+}
+

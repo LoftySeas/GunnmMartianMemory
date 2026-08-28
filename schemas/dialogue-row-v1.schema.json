@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/LoftySeas/GunnmMartianMemory/schemas/dialogue-row-v1.schema.json",
+  "title": "Gunnm dialogue row v1",
+  "type": "object",
+  "required": ["key", "source_sha256", "target", "status", "control_signature", "locale"],
+  "properties": {
+    "key": {"type": "string", "pattern": "^.+\\|[1-9][0-9]*$"},
+    "source_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "target": {"type": "string"},
+    "status": {"enum": ["untranslated", "draft", "reviewed", "approved"]},
+    "control_signature": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "locale": {"type": "string", "minLength": 1}
+  },
+  "additionalProperties": false
+}
+
