@@ -4,10 +4,9 @@
   "version": "0.1.0",
   "scripts": {
     "docs:mermaid": "node scripts/check-mermaid.mjs",
-    "docs:check": "npm run docs:mermaid && py -3 scripts/check_docs.py"
+    "docs:check": "npm run docs:mermaid && node scripts/run-doc-check.mjs"
   },
   "devDependencies": {
     "@mermaid-js/mermaid-cli": "11.12.0"
   }
 }
-
