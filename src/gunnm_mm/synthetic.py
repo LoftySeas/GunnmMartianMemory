@@ -186,8 +186,9 @@ character_map = ""
     atomic_write_text(root / "gunnm-project.toml", (root / "gunnm-project.x-orbit.toml").read_text(encoding="utf-8"))
     result = {
         "schema": "gunnm-synthetic-project-v1",
-        "root": str(root),
-        "image": str(image),
+        "fictional": True,
+        "root": ".",
+        "image": "input/synthetic.bin",
         "image_sha256": image_hash,
         "sector_count": len(raw) // RAW_SECTOR_SIZE,
         "locales": sorted(locales),
@@ -207,4 +208,3 @@ def main(argv: list[str] | None = None) -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
-
