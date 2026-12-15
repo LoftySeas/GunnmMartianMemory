@@ -12,6 +12,8 @@ save states, or emulator binaries.
 > dialogue-container, and TIM/KNJ font operations. Runtime automation and
 > collaboration adapters remain explicitly experimental.
 
+[Try a new language without a game image](docs/en/multilingual.md). Test Traditional Chinese and Spanish glyphs, then adapt a one-character French example.
+
 [Review screenshots and build verified BPS deltas](docs/en/recheck.md)
 
 ## Quick start
