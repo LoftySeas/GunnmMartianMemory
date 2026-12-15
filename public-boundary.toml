@@ -34,7 +34,7 @@ allowed_prefixes = [
 ]
 
 denied_suffixes = [
-  ".7z", ".bin", ".ccd", ".chd", ".cue", ".db", ".dll", ".ecm",
+  ".7z", ".bin", ".bps", ".ccd", ".chd", ".cue", ".db", ".dll", ".ecm",
   ".edp", ".exe", ".img", ".iso", ".knj", ".ldp", ".mdf", ".mds",
   ".p12", ".pbp", ".pem", ".pfx", ".rar", ".sav", ".spb", ".sqlite",
   ".sqlite3", ".state", ".sub", ".tim", ".xa", ".xxa", ".zip",

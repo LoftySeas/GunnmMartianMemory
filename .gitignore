@@ -27,3 +27,6 @@ gunnm-project.toml
 *.spb
 *.tim
 *.knj
+
+*.bps
+*.zip

@@ -12,6 +12,8 @@ save states, or emulator binaries.
 > dialogue-container, and TIM/KNJ font operations. Runtime automation and
 > collaboration adapters remain explicitly experimental.
 
+[Review screenshots and build verified BPS deltas](docs/en/recheck.md)
+
 ## Quick start
 
 ```powershell
