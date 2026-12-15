@@ -18,7 +18,7 @@ from gunnm_mm.synthetic import build_project  # noqa: E402
 
 
 FORBIDDEN_RELEASE_SUFFIXES = {
-    ".bin", ".cue", ".iso", ".img", ".chd", ".ldp", ".edp", ".spb",
+    ".bps", ".bin", ".cue", ".iso", ".img", ".chd", ".ldp", ".edp", ".spb",
     ".tim", ".knj", ".sav", ".state", ".db", ".sqlite", ".exe", ".dll",
 }
 

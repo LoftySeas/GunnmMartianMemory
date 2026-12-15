@@ -34,7 +34,7 @@ allowed_prefixes = [
 ]
 
 denied_suffixes = [
-  ".7z", ".bin", ".ccd", ".chd", ".cue", ".db", ".dll", ".ecm",
+  ".7z", ".bin", ".bps", ".ccd", ".chd", ".cue", ".db", ".dll", ".ecm",
   ".edp", ".exe", ".img", ".iso", ".knj", ".ldp", ".mdf", ".mds",
   ".p12", ".pbp", ".pem", ".pfx", ".rar", ".sav", ".spb", ".sqlite",
   ".sqlite3", ".state", ".sub", ".tim", ".xa", ".xxa", ".zip",
@@ -71,3 +71,9 @@ path = "docs/assets/runtime-pages.svg"
 sha256 = "842bb5f2a7c5b805dfb297f4f1187708a8bcc7dc41d5336aa4ef55faa765e2ae"
 license = "CC-BY-4.0"
 source = "authored SVG"
+
+[[media]]
+path = "docs/assets/multilingual-glyphs.svg"
+sha256 = "cf6da8533cb0a9779c2bd658c392a0a7809d68c2e83bbdc63646b199251fb21d"
+license = "CC-BY-4.0"
+source = "Original 13x13 masks read from the two synthetic builds in examples/multilingual/results.json"

@@ -8,3 +8,4 @@ recursive-include schemas *.json
 recursive-include scripts *.py *.mjs *.json
 recursive-include tests *.py
 recursive-include .github *.yml *.md
+include examples/multilingual/probe.py examples/multilingual/cases.json examples/multilingual/fr.json examples/multilingual/results.json
